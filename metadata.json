@@ -1,0 +1,8 @@
+{
+  "name": "Snake Game and Music Player",
+  "description": "An interactive Snake Game with a dark neon aesthetic combined with a customizable visual synthesizer music player featuring synthetic neon beats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
